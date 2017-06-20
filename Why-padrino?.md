@@ -1,0 +1,1 @@
+Because I was looking for a framework that has exactly what I needed, not more like rails and not less like sinatra.
